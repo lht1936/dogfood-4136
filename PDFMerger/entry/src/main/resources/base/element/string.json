@@ -1,0 +1,76 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "PDF合并工具"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "PDF合并工具入口"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "PDF合并工具"
+    },
+    {
+      "name": "permission_read_media_reason",
+      "value": "用于读取PDF文件"
+    },
+    {
+      "name": "permission_write_media_reason",
+      "value": "用于保存合并后的PDF文件"
+    },
+    {
+      "name": "permission_file_access_reason",
+      "value": "用于访问和管理PDF文件"
+    },
+    {
+      "name": "app_name",
+      "value": "PDF合并工具"
+    },
+    {
+      "name": "add_file",
+      "value": "添加PDF文件"
+    },
+    {
+      "name": "file_list",
+      "value": "文件列表"
+    },
+    {
+      "name": "no_files",
+      "value": "暂无文件，请添加PDF文件"
+    },
+    {
+      "name": "merge",
+      "value": "合并PDF"
+    },
+    {
+      "name": "merge_success",
+      "value": "合并成功"
+    },
+    {
+      "name": "merge_failed",
+      "value": "合并失败"
+    },
+    {
+      "name": "save_to",
+      "value": "保存到"
+    },
+    {
+      "name": "output_name",
+      "value": "输出文件名"
+    },
+    {
+      "name": "delete",
+      "value": "删除"
+    },
+    {
+      "name": "select_file",
+      "value": "选择文件"
+    },
+    {
+      "name": "please_select_files",
+      "value": "请先选择至少两个PDF文件"
+    }
+  ]
+}

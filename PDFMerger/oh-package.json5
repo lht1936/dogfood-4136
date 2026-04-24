@@ -1,0 +1,9 @@
+{
+  "name": "PDFMerger",
+  "version": "1.0.0",
+  "description": "PDF合并工具 - HarmonyOS应用",
+  "main": "",
+  "author": "",
+  "license": "ISC",
+  "dependencies": {}
+}
