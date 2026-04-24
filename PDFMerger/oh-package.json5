@@ -5,5 +5,7 @@
   "main": "",
   "author": "",
   "license": "ISC",
-  "dependencies": {}
+  "dependencies": {},
+  "devDependencies": {},
+  "overrides": {}
 }
